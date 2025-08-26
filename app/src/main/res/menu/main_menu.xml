@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/app/res-auto">
+    
+    <item
+        android:id="@+id/action_search_city"
+        android:icon="@drawable/ic_search"
+        android:title="搜索城市"
+        app:showAsAction="never" />
+        
+    <item
+        android:id="@+id/action_manage_cities"
+        android:icon="@drawable/ic_location"
+        android:title="城市管理"
+        app:showAsAction="ifRoom" />
+        
+    <item
+        android:id="@+id/action_weather_charts"
+        android:icon="@drawable/ic_chart"
+        android:title="天气图表"
+        app:showAsAction="never" />
+        
+    <item
+        android:id="@+id/action_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="设置"
+        app:showAsAction="never" />
+        
+</menu>

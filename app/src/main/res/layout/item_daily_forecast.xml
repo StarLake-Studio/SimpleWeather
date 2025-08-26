@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="6dp"
+    android:minHeight="48dp">
+
+    <!-- 星期 -->
+    <TextView
+        android:id="@+id/dayOfWeekText"
+        style="@style/WeatherTextPrimary"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:text="今天"
+        android:textSize="13sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        tools:text="今天" />
+
+    <!-- 天气图标 -->
+    <TextView
+        android:id="@+id/weatherIconText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="8dp"
+        android:text="☀️"
+        android:textSize="18sp"
+        tools:text="☀️" />
+
+    <!-- 降水概率 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="5dp"
+            android:layout_height="5dp"
+            android:background="@drawable/rain_drop"
+            android:backgroundTint="?attr/colorPrimary" />
+
+        <TextView
+            android:id="@+id/precipitationText"
+            style="@style/WeatherTextSecondary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="3dp"
+            android:minWidth="28dp"
+            android:text="20%"
+            android:textAlignment="textEnd"
+            android:textSize="11sp"
+            tools:text="20%" />
+
+    </LinearLayout>
+
+    <!-- 温度范围 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- 最低温度 -->
+        <TextView
+            android:id="@+id/minTemperatureText"
+            style="@style/WeatherTextSecondary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="28dp"
+            android:text="18°"
+            android:textAlignment="textEnd"
+            android:textSize="13sp"
+            tools:text="18°" />
+
+        <View
+            android:layout_width="12dp"
+            android:layout_height="1.5dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="?attr/colorOutline" />
+
+        <!-- 最高温度 -->
+        <TextView
+            android:id="@+id/maxTemperatureText"
+            style="@style/WeatherTextPrimary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="28dp"
+            android:text="25°"
+            android:textAlignment="textStart"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            tools:text="25°" />
+
+    </LinearLayout>
+
+</LinearLayout>

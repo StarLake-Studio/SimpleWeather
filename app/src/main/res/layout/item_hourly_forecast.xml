@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="16dp"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- 时间 -->
+    <TextView
+        android:id="@+id/timeText"
+        style="@style/WeatherTextSecondary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="12:00"
+        android:textSize="12sp"
+        tools:text="12:00" />
+
+    <!-- 天气图标 -->
+    <TextView
+        android:id="@+id/weatherIconText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="8dp"
+        android:text="☀️"
+        android:textSize="24sp"
+        tools:text="☀️" />
+
+    <!-- 温度 -->
+    <TextView
+        android:id="@+id/temperatureText"
+        style="@style/WeatherTextPrimary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="25°"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:text="25°" />
+
+    <!-- 降水概率 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/rain_drop"
+            android:backgroundTint="?attr/colorPrimary" />
+
+        <TextView
+            android:id="@+id/precipitationText"
+            style="@style/WeatherTextSecondary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:text="20%"
+            android:textSize="10sp"
+            tools:text="20%" />
+
+    </LinearLayout>
+
+</LinearLayout>

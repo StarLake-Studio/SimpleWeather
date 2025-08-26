@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <group android:scaleX="0.58"
+        android:scaleY="0.58"
+        android:translateX="22.68"
+        android:translateY="22.68">
+        
+        <!-- 太阳 -->
+        <path
+            android:fillColor="#FFD60A"
+            android:pathData="M54,16c21.1,0 38,16.9 38,38s-16.9,38 -38,38s-38,-16.9 -38,-38S32.9,16 54,16z" />
+        
+        <!-- 云朵 -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M76,48c11,0 20,9 20,20s-9,20 -20,20H36c-8.8,0 -16,-7.2 -16,-16c0,-7.4 5,-13.6 11.8,-15.4C32.4,53.8 34.1,52 36.2,52c1.2,0 2.3,0.4 3.2,1.1C42.1,50.2 45.9,48 50,48c1.7,0 3.3,0.3 4.8,0.8C57.8,44.6 62.6,42 68,42C73.5,42 78.2,45.5 79.4,50.4C79.6,50.4 79.8,50.4 80,50.4z" />
+        
+    </group>
+    
+</vector>
