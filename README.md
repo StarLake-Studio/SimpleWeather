@@ -68,7 +68,7 @@
 
 1. **克隆项目**
    ```bash
-   git clone https://github.com/your-username/SimpleWeather.git
+   git clone https://github.com/StarLake-Studio/SimpleWeather.git
    cd SimpleWeather
    ```
 
@@ -175,8 +175,8 @@ app/
 遇到问题？请通过以下方式反馈：
 
 1. 查看 [常见问题](./BUILD_ISSUES_SOLUTION.md)
-2. 搜索 [现有Issues](https://github.com/your-username/SimpleWeather/issues)
-3. 创建 [新Issue](https://github.com/your-username/SimpleWeather/issues/new)
+2. 搜索 [现有Issues](https://github.com/StarLake-Studio/SimpleWeather/issues)
+3. 创建 [新Issue](https://github.com/StarLake-Studio/SimpleWeather/issues/new)
 
 ## 🤝 贡献指南
 
@@ -206,8 +206,8 @@ app/
 
 ## 📞 联系方式
 
-- 项目主页：[https://github.com/your-username/SimpleWeather](https://github.com/your-username/SimpleWeather)
-- 问题反馈：[Issues](https://github.com/your-username/SimpleWeather/issues)
+- 项目主页：[https://github.com/your-username/SimpleWeather](https://github.com/StarLake-Studio/SimpleWeather)
+- 问题反馈：[Issues](https://github.com/StarLake-Studio/SimpleWeather/issues)
 
 ---
 
