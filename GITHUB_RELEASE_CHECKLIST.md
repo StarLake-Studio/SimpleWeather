@@ -54,7 +54,7 @@ git init
 git add .
 git commit -m "feat: initial commit - complete weather app with QWeather API"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/SimpleWeather.git
+git remote add origin https://github.com/StarLake-Studio/SimpleWeather.git
 git push -u origin main
 ```
 
