@@ -5,7 +5,7 @@
 ## 🚀 如何贡献
 
 ### 🐛 报告Bug
-1. 检查 [Issues](https://github.com/your-username/SimpleWeather/issues) 确认bug未被报告过
+1. 检查 [Issues](https://github.com/StarLake-Studio/SimpleWeather/issues) 确认bug未被报告过
 2. 创建新Issue，包含：
    - 详细的bug描述
    - 复现步骤
@@ -122,8 +122,8 @@
 如果您在贡献过程中遇到任何问题：
 
 1. 查看项目的 [文档](./README.md)
-2. 搜索现有的 [Issues](https://github.com/your-username/SimpleWeather/issues)
-3. 在 [Discussions](https://github.com/your-username/SimpleWeather/discussions) 中提问
+2. 搜索现有的 [Issues](https://github.com/StarLake-Studio/SimpleWeather/issues)
+3. 在 [Discussions](https://github.com/StarLake-Studio/SimpleWeather/discussions) 中提问
 4. 联系维护者
 
 ## 📄 行为准则
