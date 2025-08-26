@@ -32,7 +32,12 @@
 
 ## 📸 应用截图
 
-> **注意**: 请在此处添加应用截图展示
+![Screenshot_20250826_215344_com simpleweather](https://github.com/user-attachments/assets/3664f9b2-b82a-443a-9bf3-304fb7d54a8c)
+![Screenshot_20250826_215350_com simpleweather](https://github.com/user-attachments/assets/efab217d-7556-4b4c-86ca-39329c33d1da)
+![Screenshot_20250826_215355_com simpleweather](https://github.com/user-attachments/assets/5b36075c-d5c6-4851-8dc2-e5b973a1ac50)
+![Screenshot_20250826_215401_com simpleweather](https://github.com/user-attachments/assets/9c566181-13e9-4cdf-9f9a-243ea9ef6b09)
+![Screenshot_20250826_215407_com simpleweather](https://github.com/user-attachments/assets/7af25c78-8864-4009-aa19-3e701c83f5b1)
+
 
 ## 🛠️ 技术栈
 
